@@ -6,4 +6,4 @@ Juego de escape en consola hecho en python para la clase de POO
 
 Ejecutar el archivo main.py en terminal
 
-Versión en desarrollo para explortación
+Versión en desarrollo para exploración
